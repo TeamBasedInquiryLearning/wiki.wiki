@@ -7,7 +7,7 @@ Our codespace is set up to allow the authoring of our web and print targets usin
 the PreTeXt authoring toolkit described
 [in the PreTeXt Guide](https://pretextbook.org/doc/guide/html/tutorial-github.html).
 
-## Building slides
+## Building slides (linear algebra only)
 
 Slides can be built using the Terminal tab in your Codespace.
 
@@ -32,9 +32,10 @@ at <http://linear.tbil.org>.
 
 1. `build web` target using PreTeXt
 2. `build print` target using PreTeXt 
-3. Build slides using `python scripts/slides.py`
+3. Build slides using `python scripts/slides.py` (linear algebra only)
 4. Build bank using `python scripts/bank.py`
-    - One liner: `pretext build web && pretext build print && python scripts/slides.py && python scripts/bank.py`
+    - One liner (LA): `pretext build web && pretext build print && python scripts/slides.py && python scripts/bank.py`
+    - One liner (calc): `pretext build web && pretext build print && python scripts/bank.py`
 5. `deploy` using PreTeXt
     - `pretext deploy --stage-only` can be used to stage what deployment will look like in `output/stage`
 
