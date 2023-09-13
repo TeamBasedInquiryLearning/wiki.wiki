@@ -21,7 +21,7 @@ a new outcome, set it up in the main bank first, then run this command.)
 python scripts/bank/edit_outcome.py AB1
 ```
 
-This will create a folder `/exercise-preview/outcomes/preview` that contains
+This will create a folder `/exercises/sandbox/outcome` that contains
 the `template.xml` and `generator.sage` files for outcome `AB1`.
 
 You can then edit `template.xml` and `generator.sage` to make changes.
