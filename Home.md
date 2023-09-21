@@ -12,7 +12,7 @@ the PreTeXt authoring toolkit described
 2. **Make your changes**. Be sure to preview the output.
 3. **Commit and pushyour changes**. 
 
-Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See below about fixing branch issues.
+Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See [below](https://github.com/TeamBasedInquiryLearning/wiki/wiki#how-to-fix-branch-issues) about fixing branch issues.
 
 4. **Create a pull request**. 
 
