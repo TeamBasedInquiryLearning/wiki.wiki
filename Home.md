@@ -7,6 +7,17 @@ Our codespace is set up to allow the authoring of our web and print targets usin
 the PreTeXt authoring toolkit described
 [in the PreTeXt Guide](https://pretextbook.org/doc/guide/html/tutorial-github.html).
 
+## General Workflow
+1. **Create a new branch**. 
+2. **Make your changes**. Be sure to preview the output.
+3. **Commit and pushyour changes**. 
+
+Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See below about fixing branch issues.
+
+4. **Create a pull request**. 
+
+See [here](https://github.com/TeamBasedInquiryLearning/wiki/wiki/Detailed-authoring-instructions) for detailed instructions with screenshots of how to do this in Codespaces.
+
 ## Building slides (linear algebra only)
 
 Slides can be built using the Terminal tab in your Codespace.
