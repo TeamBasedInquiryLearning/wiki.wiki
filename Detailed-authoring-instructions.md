@@ -17,7 +17,7 @@ To the right of where it says 'Changes', if you hover a + will appear--click thi
 
 Type a commit message into the box, and then select 'Commit and Sync' from the blue Commit dropdown.  You will likely get a message 'The branch branch-name has no remote branch. Would you like to publish this branch?'  Hit "OK". This warning just means you created a branch locally, but haven't told the Github website yet about it.
 
-Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See below about fixing branch issues.
+Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See [How to fix Branch Issues](https://github.com/TeamBasedInquiryLearning/wiki/wiki/Home/_edit#how-to-fix-branch-issues).
 
 4. **Create a pull request**. You should get a popup in the bottom right prompting you to 'Create a Pull Request'.  Do this.  
 <img width="75%" alt="Screenshot 2023-09-21 at 9 49 31 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/aa70e469-fc53-468b-a5ff-1f8d0d63cca8">
@@ -26,3 +26,4 @@ You should type in a description of your changes.  To the right of where it says
 <img width="75%" alt="Screenshot 2023-09-21 at 9 51 20 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/1c40ae8d-3903-4cc4-9a28-b8bd4b704228">
 
 You'll now get a preview of the pull request from the Github website; you can just close this.  The reviewer you selected will be notified, and will either approve and merge in your changes, or start a discussion about them.
+
