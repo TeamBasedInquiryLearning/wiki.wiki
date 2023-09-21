@@ -1,4 +1,4 @@
-## Detailed Authoring Instructions Using Codespaces
+
 1. **Create a new branch**. The branch name will be displayed in the bottom toolbar, just to the right of the blue Codespaces box.  If you haven't done anything, it should say 'main'. 
 <img width="75%" alt="Screenshot 2023-09-21 at 9 27 53 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/d178ec4f-39a2-4c9c-8b98-ae8964bd51e8">
 
