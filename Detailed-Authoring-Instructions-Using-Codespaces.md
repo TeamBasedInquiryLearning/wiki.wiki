@@ -6,6 +6,7 @@ Click on that, select "Create new branch".
 <img width="75%" alt="Screenshot 2023-09-21 at 9 30 10 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/e93b88da-f68f-459d-9ad6-a3ac6e1aab71">
 
 Then type in a name of your new branch. Ideally this describes the changes you will make, but is ultimately not super important.
+
 <img width="75%" alt="Screenshot 2023-09-21 at 9 30 35 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/5378eb19-6c62-466e-a132-eef923eb72a8">
 
 2. **Make your changes**. Be sure to preview the output.
