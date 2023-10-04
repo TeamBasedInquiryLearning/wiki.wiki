@@ -16,7 +16,7 @@ Note: if you receive the error message `Can't push refs to remote. Try running "
 
 4. **Create a pull request**. 
 
-See [here](https://github.com/TeamBasedInquiryLearning/wiki/wiki/Detailed-authoring-instructions) for detailed instructions with screenshots of how to do this in Codespaces.
+See [here](https://github.com/TeamBasedInquiryLearning/wiki/wiki/Detailed-Authoring-Instructions-Using-Codespaces) for detailed instructions with screenshots of how to do this in Codespaces.
 
 ## Building exercise bank
 
