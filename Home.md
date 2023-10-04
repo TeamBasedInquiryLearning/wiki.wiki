@@ -18,21 +18,13 @@ Note: if you receive the error message `Can't push refs to remote. Try running "
 
 See [here](https://github.com/TeamBasedInquiryLearning/wiki/wiki/Detailed-authoring-instructions) for detailed instructions with screenshots of how to do this in Codespaces.
 
-## Building slides (linear algebra only)
-
-Slides can be built using the Terminal tab in your Codespace.
-
-```bash
-/workspaces/linear-algebra# python scripts/slides.py
-```
-
 ## Building exercise bank
 
 Currently CheckIt is not set up to work with Codespaces, but the bank can still be
 built.
 
 ```bash
-/workspaces/linear-algebra# python scripts/bank.py
+python scripts/bank/build.py
 ```
 
 ## Deploying to the public
@@ -43,12 +35,11 @@ at <http://linear.tbil.org>.
 
 1. `build web` target using PreTeXt
 2. `build print` target using PreTeXt 
-3. Build slides using `python scripts/slides.py` (linear algebra only)
-4. Build bank using `python scripts/bank.py`
-    - One liner (LA): `pretext build web && pretext build print && python scripts/slides.py && python scripts/bank.py`
-    - One liner (calc): `pretext build web && pretext build print && python scripts/bank.py`
+4. Build bank using `python scripts/bank/build.py`
+    - One liner: `pretext build web && pretext build print && python scripts/bank/build.py`
 5. `deploy` using PreTeXt
     - `pretext deploy --stage-only` can be used to stage what deployment will look like in `output/stage`
+    - Then use `pretext view` and navigate to `/output/stage/` to see what that will look like
 
 ## How to fix branch issues
 
@@ -56,7 +47,7 @@ If you accidentally make updates to the `main` branch, after pushing you will ge
 `Can't push refs to remote. Try running "Pull" first to integrate your changes.`
 
 To fix this, open the Terminal and
-enter this line, changing `my-new-branch` to something approriate. 
+enter this line, changing `my-new-branch` to something appropriate. 
 
 ```bash
 BRANCH=my-new-branch
