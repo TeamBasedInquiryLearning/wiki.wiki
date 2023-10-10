@@ -11,6 +11,8 @@ the PreTeXt authoring toolkit described
     - [1](https://pretextbook.org/doc/quickref/quickref-pretext.pdf)
     - [2](https://rellek.net/ptx/cheatsheet/cheatsheet.html)
 
+- Crash course video tutorial (recorded Oct 10): https://youtu.be/dPFCF8GL1aE
+
 ## General Workflow
 1. **Create a new branch**. 
 2. **Make your changes**. Be sure to preview the output.
