@@ -7,7 +7,9 @@ Our codespace is set up to allow the authoring of our web and print targets usin
 the PreTeXt authoring toolkit described
 [in the PreTeXt Guide](https://pretextbook.org/doc/guide/html/tutorial-github.html).
 
-- [PreTeXt Cheatsheet](https://pretextbook.org/doc/quickref/quickref-pretext.pdf)
+- PreTeXt Cheatsheets:
+    - [1](https://pretextbook.org/doc/quickref/quickref-pretext.pdf)
+    - [2](https://rellek.net/ptx/cheatsheet/cheatsheet.html)
 
 ## General Workflow
 1. **Create a new branch**. 
