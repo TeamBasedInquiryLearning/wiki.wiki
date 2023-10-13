@@ -36,8 +36,7 @@ python scripts/bank/build.py
 ## Deploying to the public
 
 These steps should be followed from the `main` branch only to ensure
-only the accepted changes to the book are deployed to the public
-at <http://linear.tbil.org>.
+only the accepted changes to the book are deployed to the public.
 
 1. `build web` target using PreTeXt
 2. `build print` target using PreTeXt 
