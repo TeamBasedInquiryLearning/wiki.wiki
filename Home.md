@@ -3,6 +3,8 @@
 The project is set up to use [GitHub Codespaces](https://github.com/features/codespaces)
 to supporting authoring within the web browser, or a locally installed VS Code application.
 
+TIP: Use Chrome.
+
 Our codespace is set up to allow the authoring of our web and print targets using
 the PreTeXt authoring toolkit described
 [in the PreTeXt Guide](https://pretextbook.org/doc/guide/html/tutorial-github.html).
