@@ -5,39 +5,13 @@ TBIL projects), please use the CheckIt wiki:
 
 https://github.com/StevenClontz/checkit/wiki/
 
-## Workflow to edit/preview a specific outcome
+## Workflow to edit a specific outcome
 
-*pending https://github.com/TeamBasedInquiryLearning/calculus/pull/73 *
+The CheckIt dashboard is not currently supported in VS Code.
 
-Since several of the authoring tools for CheckIt don't work great outside of
-CoCalc, here is how you can author/edit/preview CheckIt content using a GitHub
-Codespace.
+When authoring a CheckIt outcome, run the following line in a Terminal
+to spin up a fresh preivew or a specific outcome:
 
-Open a terminal and run this script to create a "preview" CheckIt bank that
-just includes the single existing learning outcome `AB1`. (If you want to create
-a new outcome, set it up in the main bank first, then run this command.)
-
-```bash
-python scripts/bank/edit_outcome.py AB1
 ```
-
-This will create a folder `/exercises/sandbox/outcome` that contains
-the `template.xml` and `generator.sage` files for outcome `AB1`.
-
-You can then edit `template.xml` and `generator.sage` to make changes.
-To see the result of these changes, running this command
-
-```bash
 python scripts/bank/preview_outcome.py
-```
-
-will provide a link where you can see the latest version of the changes
-(or will spit out an error if one exists).
-
-Finally, to update the bank, this command will copy your updated changes
-to the main bank where they can be committed/pushed (don't forget to do this
-on a non-`main` branch!).
-
-```bash
-python scripts/bank/update_outcome.py
 ```
