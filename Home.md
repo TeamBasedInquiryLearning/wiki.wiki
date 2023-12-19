@@ -46,8 +46,7 @@ only the accepted changes to the book are deployed to the public.
 4. Build bank using `python scripts/bank/build.py`
     - One liner: `pretext build web && pretext build print && pretext build slides && python scripts/bank/build.py`
 5. `deploy` using PreTeXt
-    - `pretext deploy --stage-only` can be used to stage what deployment will look like in `output/stage`
-    - Then use `pretext view` and navigate to `/output/stage/` to see what that will look like
+    - `pretext deploy --preview` can be used to stage what deployment will look like in `output/stage` and open a preview browser
 
 ## How to fix branch issues
 
