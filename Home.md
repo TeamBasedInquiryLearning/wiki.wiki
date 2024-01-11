@@ -43,8 +43,9 @@ only the accepted changes to the book are deployed to the public.
 1. `build web` target using PreTeXt
 2. `build print` target using PreTeXt 
 2. `build slides` target using PreTeXt 
+2. `build worksheet` target using PreTeXt
 4. Build bank using `python scripts/bank/build.py`
-    - One liner: `pretext build web && pretext build print && pretext build slides && python scripts/bank/build.py`
+    - One liner: `pretext build web && pretext build print && pretext build slides && pretext build worksheet && python scripts/bank/build.py`
 5. `deploy` using PreTeXt
     - `pretext deploy --preview` can be used to stage what deployment will look like in `output/stage` and open a preview browser
 
