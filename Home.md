@@ -49,6 +49,10 @@ only the accepted changes to the book are deployed to the public.
 5. `deploy` using PreTeXt
     - `pretext deploy --preview` can be used to stage what deployment will look like in `output/stage` and open a preview browser
 
+Alternatively, all (non Checkit) pretext targets can be built using
+```
+for TARGET in $(xpath -q -e '//target[not(@name="checkit")]/@name' project.ptx | sed 's/name="//' | sed 's/"//'); do pretext build $TARGET; done
+```
 ## How to fix branch issues
 
 If you accidentally make updates to the `main` branch, after pushing you will get the error message
