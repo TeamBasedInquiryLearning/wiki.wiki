@@ -3,3 +3,11 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 * In a `<definition>`, be sure to enclose the term being defined in a `<term>` tag.
 * Graphs should be produced with a `<sageplot>`, whenever possible. Note that this is likely to change in the future -- a new method of generating graphs is under development (but not yet ready) that will provide more accessibility benefits.  
 * It is also best practice to write the `<sageplot>` (or other image generating code) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
+* To add instructor notes, use the following (currently only implemented in the PreCalculus book):
+
+```
+<commentary component="instructor">
+  <title>Instructor Note</title>
+  <p>Your note goes here.</p>
+</commentary>
+```
