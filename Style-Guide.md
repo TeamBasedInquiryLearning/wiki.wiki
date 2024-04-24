@@ -12,3 +12,5 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 </commentary>
 ```
 * In an `<activity>` that uses `<task>`s, be sure to include the content of the `<task>` in a `<statement>`. This ensures that if an `<answer>` is provided (for an instructor version) that it behaves properly.
+* In an `<answer>`, use the following format:
+`<answer>`
