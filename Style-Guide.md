@@ -13,4 +13,5 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 ```
 * In an `<activity>` that uses `<task>`s, be sure to include the content of the `<task>` in a `<statement>`. This ensures that if an `<answer>` is provided (for an instructor version) that it behaves properly.
 * In an `<answer>`, use the following format:
-`<answer>`
+    * Write letter of answer choice if multiple choice. Write out answer if not multiple choice.
+    * If needed, write rationale for the distractors or facilitation notes in a new paragraph.
