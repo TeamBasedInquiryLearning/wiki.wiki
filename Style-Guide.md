@@ -5,18 +5,19 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 * It is also best practice to write the `<sageplot>` (or other image generating code) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
 * To add instructor notes, use the following (currently only implemented in the PreCalculus book):
 
-```
+```xml
 <commentary component="instructor">
   <title>Instructor Note</title>
   <p>Your note goes here.</p>
 </commentary>
 ```
+
 * In an `<activity>` that uses `<task>`s, be sure to include the content of the `<task>` in a `<statement>`. This ensures that if an `<answer>` is provided (for an instructor version) that it behaves properly.
 * In an `<answer>`, use the following format:
     * Write letter of answer choice if multiple choice. Write out answer if not multiple choice.
     * If needed, write rationale for the distractors or facilitation notes in a new paragraph.
    
-```
+```xml
 <answer>
   <p>Letter or answer</p>
   <p>Rationale</p>
