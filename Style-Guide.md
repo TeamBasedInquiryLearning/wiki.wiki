@@ -19,6 +19,6 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 ```
 <answer>
   <p>Letter or answer</p>
-  <p>Rationale<\p>
+  <p>Rationale</p>
 </answer>
 ```
