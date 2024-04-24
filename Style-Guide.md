@@ -15,3 +15,10 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 * In an `<answer>`, use the following format:
     * Write letter of answer choice if multiple choice. Write out answer if not multiple choice.
     * If needed, write rationale for the distractors or facilitation notes in a new paragraph.
+   
+```
+<answer>
+  <p>Letter or answer</p>
+  <p>Rationale<\p>
+</answer>
+```
