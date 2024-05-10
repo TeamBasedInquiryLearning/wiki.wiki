@@ -23,3 +23,6 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
   <p>Rationale</p>
 </answer>
 ```
+
+* If you want to use a table within an `<answer>` or something else that only appears in the instructor version, use a bare `<tabular>` without a `<table>` to prevent it from being numbered.  Otherwise in the student version, the numbers will appear to jump.
+* You can also use a bare `<tabular>` in an activity to prevent the table from being numbered. Probably the only reason you would want it numbered is so you can reference it elsewhere.
