@@ -5,9 +5,12 @@ TBIL projects), please use the CheckIt wiki:
 
 https://github.com/StevenClontz/checkit/wiki/
 
-## Workflow to edit a specific outcome
+## Workflows to edit CheckIt in Codespaces
 
-The CheckIt dashboard is not currently supported in VS Code.
+### Option A
+
+- PRO: spins up an actual CheckIt viewer
+- CON: very slow when images are involved
 
 When authoring a CheckIt outcome, run the following line in a Terminal
 to spin up a fresh preivew or a specific outcome:
@@ -15,3 +18,12 @@ to spin up a fresh preivew or a specific outcome:
 ```
 python scripts/bank/preview_outcome.py
 ```
+
+### Option B
+
+- PRO: Reasonable-ish speed for authoring/previewing images
+- CON: Lots of work and extra steps to get to that point
+
+Set up JupyterLab to run the CheckIt Dashboard in your browser.
+
+TODO
