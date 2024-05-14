@@ -19,6 +19,8 @@ to spin up a fresh preivew or a specific outcome:
 python scripts/bank/preview_outcome.py
 ```
 
+(When prompted, enter the slug for the outcome you wish to preview.)
+
 ### Option B
 
 - PRO: Reasonable-ish speed for authoring/previewing images
