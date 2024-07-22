@@ -1,3 +1,9 @@
+# THIS WIKI HAS MOVED
+
+<https://github.com/TeamBasedInquiryLearning/library/wiki/Home/>
+
+---
+
 ## Authoring
 
 The project is set up to use [GitHub Codespaces](https://github.com/features/codespaces)
